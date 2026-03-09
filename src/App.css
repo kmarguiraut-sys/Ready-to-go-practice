@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: white;
+}
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── HEADER ── */
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 50px;
+  border-bottom: 1px solid #e5e5e5;
+  background-color: white;
+}
+
+header svg {
+  display: block;
+  width: 300px;
+  height: 100px;
+}
+
+/* ── SECTION ── */
+.controls-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  flex: 1;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+/* ── SWITCH BUTTONS (composant) ── */
+main {
+  display: flex;
+  gap: 12px;
+}
+
+main button {
+  padding: 10px 28px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1.5px solid #5c48d3;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.yes {
+  color: white;
+  background-color: #5c48d3;
+}
+
+.no {
+  color: #5c48d3;
+  background-color: white;
+}
+
+/* ── GO / NO WAY ── */
+.stay,
+.launch {
+  position: static;
+  padding: 28px 40px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  border-radius: 12px;
+  color: white;
+  border: none;
+}
+
+.stay {
+  background-color: #e03e3e;
+}
+
+.launch {
+  background-color: #2eb87a;
+}
+
+/* ── FOOTER ── */
+footer {
+  text-align: center;
+  padding: 50px;
+
+  background-color: white;
+}
+
+footer p {
+  font-size: 20px;
+  color: #888;
+}
+
+.bold {
+  font-weight: 700;
+  color: #222;
+}
